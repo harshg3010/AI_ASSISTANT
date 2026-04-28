@@ -10,7 +10,11 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 app.use(
   cors({
-    origin: "*", // for now OK
+    origin: [
+      "http://localhost:5173",
+      "https://ai-assistant-nine-liart.vercel.app",
+    ],
+    methods: ["GET", "POST"],
   })
 );
 app.use(express.json());
