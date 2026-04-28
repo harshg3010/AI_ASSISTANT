@@ -8,11 +8,9 @@ const spellCheckRoute = require("./routes/spellCheck");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-
 app.use(
   cors({
-    origin: ["http://localhost:5173"], // later update with Vercel URL
-    methods: ["GET", "POST"],
+    origin: "*", // for now OK
   })
 );
 app.use(express.json());
